@@ -51,7 +51,7 @@ tr:last-child td{border-bottom:0}
 <main>
   <header class="doc-head">
     <h1>RUNVEAL 개인정보 처리방침</h1>
-    <p class="meta">시행일 2026년 11월 24일 · 버전 1.1</p>
+    <p class="meta">시행일 2026년 11월 29일 · 버전 1.2</p>
   </header>
 
   <p class="intro">RUNVEAL 팀(이하 "팀")은 「개인정보 보호법」에 따라 이용자의 개인정보를 보호하고 이와 관련한 고충을 원활하게 처리할 수 있도록 다음과 같이 개인정보 처리방침을 수립·공개합니다.</p>
@@ -61,7 +61,7 @@ tr:last-child td{border-bottom:0}
     <div class="card"><b>회원가입</b><span>없어요. 로그인 없이 이용해요</span></div>
     <div class="card"><b>제3자 제공</b><span>하지 않아요</span></div>
     <div class="card wide accent"><b>위치 정보</b><span>기능에 필요한 위치만 서버에서 처리한 뒤 바로 폐기하고, 러닝 기록은 기기에만 저장해요</span></div>
-    <div class="card wide"><b>앱 이용 통계 (iOS)</b><span>서비스 개선을 위해 Google Analytics로 이름·연락처 없이 앱 이용 통계를 수집해요. 광고에는 쓰지 않아요</span></div>
+    <div class="card wide"><b>앱 이용 통계</b><span>서비스 개선을 위해 Google Analytics로 이름·연락처·위치 좌표 없이 앱 이용 통계(기능 이용 기록, 러닝 거리·시간 요약 등)를 수집해요. 광고에는 쓰지 않아요</span></div>
     <div class="card wide"><b>문의</b><span><a href="mailto:runveal.team@gmail.com">runveal.team@gmail.com</a></span></div>
   </div>
 
@@ -90,7 +90,7 @@ tr:last-child td{border-bottom:0}
     <li>서비스 제공: 경로 추천, GPS 경로 보정, 현재 동네 확인, Health Connect 러닝 기록 불러오기</li>
     <li>서비스 안정성 확보: 과도한 요청 방지</li>
     <li>문의 응대: 문의 확인 및 답변</li>
-    <li>서비스 개선: 앱 이용 통계 분석 (iOS 앱)</li>
+    <li>서비스 개선: 앱 이용 통계 분석 (기능별 이용률, 러닝 완주율, 코스 추천 성공률 등 파악)</li>
   </ol>
 
   <h2 id="p2">제2조 (처리하는 정보와 보유기간)</h2>
@@ -117,8 +117,8 @@ tr:last-child td{border-bottom:0}
           <td>문의 처리 완료 후 1년이 지나면 삭제</td>
         </tr>
         <tr>
-          <td>앱 이용 통계 (iOS 앱)</td>
-          <td>앱 인스턴스 ID(앱 설치마다 무작위로 만들어지는 값), 기기 정보(기기 모델, OS 버전, 언어 설정), 앱 버전, 화면 조회·버튼 이용 등 앱 이용 기록, IP 주소로 추정한 대략적 지역(국가·도시)</td>
+          <td>앱 이용 통계</td>
+          <td>앱 인스턴스 ID(앱 설치마다 무작위로 만들어지는 값), 기기 정보(기기 모델, OS 버전, 언어 설정), 앱 버전, 앱 최초 실행·접속 일시와 이용 시간, IP 주소로 추정한 대략적 지역(국가·도시), 기능 이용 기록(러닝 시작·완료, 코스 추천 요청과 추천 결과 수, 추천 코스로 러닝 시작, 코스 저장), 러닝 요약 정보(앱에서 측정한 러닝 1회의 거리, 시간, 새로 탐험한 거리), 위치 권한 허용·거부 여부<br><span class="note">위치 좌표와 러닝 경로는 포함하지 않으며, Health Connect에서 불러온 기록은 수집하지 않습니다.</span></td>
           <td>개인정보 보호법 제15조 제1항 제6호 (정당한 이익: 서비스 품질 개선)</td>
           <td>수집일로부터 2개월</td>
         </tr>
@@ -140,6 +140,7 @@ tr:last-child td{border-bottom:0}
       </tbody>
     </table>
   </div>
+  <p class="note">다만 앱에서 측정한 러닝 1회의 거리, 시간, 새로 탐험한 거리는 서비스 개선을 위해 제2조의 앱 이용 통계로 수집됩니다. 이때 러닝 경로와 위치 좌표는 전송하지 않습니다.</p>
   <p><b>서버에서 처리한 뒤 바로 폐기하는 정보</b></p>
   <p>다음 기능을 위해 필요한 위치 정보는 국내(서울)에 있는 팀의 서버로 전송되어 처리됩니다. 서버는 결과를 계산한 뒤 위치 정보를 저장하지 않고 즉시 폐기하며, 서버 기록(로그)에도 남기지 않습니다. 지역명 변환은 팀의 서버에서 자체 데이터로 처리하며, 위치 정보를 외부 업체로 보내지 않습니다.</p>
   <div class="table-wrap">
@@ -160,7 +161,7 @@ tr:last-child td{border-bottom:0}
   <p><b>Health Connect 정보의 이용 (Android 앱)</b></p>
   <ol>
     <li>팀은 이용자가 Health Connect에서 접근을 허용한 경우에만 운동 세션과 거리 정보를 읽어옵니다.</li>
-    <li>Health Connect에서 받은 정보는 러닝 기록 불러오기 기능에만 사용하며, 광고, 판매, 제3자 제공에 사용하지 않습니다.</li>
+    <li>Health Connect에서 받은 정보는 러닝 기록 불러오기 기능에만 사용하며, 광고, 판매, 제3자 제공, 앱 이용 통계 수집에 사용하지 않습니다.</li>
     <li>불러온 기록은 이용자의 기기에만 저장되며, 기록을 삭제하거나 앱을 삭제하면 함께 삭제됩니다.</li>
   </ol>
 
@@ -184,19 +185,19 @@ tr:last-child td{border-bottom:0}
       <thead><tr><th>수탁자</th><th>위탁 업무</th></tr></thead>
       <tbody>
         <tr><td>Microsoft Corporation (Microsoft Azure, Korea Central 리전, 서울)</td><td>서버 운영 및 위치 기반 기능 처리</td></tr>
-        <tr><td>Google LLC (Google Analytics for Firebase)</td><td>앱 이용 통계 수집 및 분석 (iOS 앱)</td></tr>
+        <tr><td>Google LLC (Google Analytics for Firebase)</td><td>앱 이용 통계 수집 및 분석</td></tr>
       </tbody>
     </table>
   </div>
   <p><b>개인정보의 국외 이전</b></p>
-  <p>팀은 iOS 앱의 이용 통계 분석을 위해 다음과 같이 개인정보를 국외로 이전합니다. 위치 정보와 러닝 기록은 국외로 이전하지 않습니다.</p>
+  <p>팀은 앱 이용 통계 분석을 위해 다음과 같이 개인정보를 국외로 이전합니다. 위치 좌표, 러닝 경로, Health Connect에서 불러온 기록은 국외로 이전하지 않습니다.</p>
   <div class="table-wrap">
     <table>
       <thead><tr><th>구분</th><th>내용</th></tr></thead>
       <tbody>
         <tr><td>이전받는 자</td><td>Google LLC (개인정보 문의: <a href="https://support.google.com/policies/contact/general_privacy_form">Google 개인정보 문의 양식</a>)</td></tr>
         <tr><td>이전 국가</td><td>미국 등 Google의 데이터 센터가 있는 국가</td></tr>
-        <tr><td>이전 시기와 방법</td><td>iOS 앱을 이용할 때 네트워크를 통해 수시로 전송</td></tr>
+        <tr><td>이전 시기와 방법</td><td>앱(Android, iOS)을 이용할 때 네트워크를 통해 수시로 전송</td></tr>
         <tr><td>이전 항목</td><td>제2조의 앱 이용 통계 항목</td></tr>
         <tr><td>이전 목적</td><td>앱 이용 통계 분석을 통한 서비스 개선</td></tr>
         <tr><td>보유 기간</td><td>수집일로부터 2개월</td></tr>
@@ -221,9 +222,8 @@ tr:last-child td{border-bottom:0}
   <h2 id="p10">제10조 (자동 수집 장치)</h2>
   <ol>
     <li>팀은 앱에서 쿠키와 광고 식별자(IDFA, 광고 ID)를 사용하지 않으며, 맞춤형 광고를 하지 않습니다.</li>
-    <li>iOS 앱은 서비스 개선을 위해 Google Analytics for Firebase로 제2조의 앱 이용 통계를 자동으로 수집합니다. 수집한 정보는 통계 분석에만 사용하며, 이용자 개인을 알아보는 데 사용하지 않습니다.</li>
+    <li>앱(Android, iOS)은 서비스 개선을 위해 Google Analytics for Firebase로 제2조의 앱 이용 통계를 자동으로 수집합니다. 수집한 정보는 통계 분석에만 사용하며, 이용자 개인을 알아보는 데 사용하지 않습니다.</li>
     <li>수집을 원하지 않는 이용자는 앱을 삭제하여 수집을 중단할 수 있으며, 이미 수집된 정보는 제2조의 보유 기간이 지나면 자동으로 삭제됩니다.</li>
-    <li>Android 앱은 현재 앱 이용 통계를 수집하지 않습니다.</li>
   </ol>
 
   <h2 id="p11">제11조 (개인정보 보호책임자)</h2>
@@ -245,9 +245,10 @@ tr:last-child td{border-bottom:0}
 
   <h2 id="p13">제13조 (개인정보 처리방침의 변경)</h2>
   <ol>
-    <li>이 개인정보 처리방침은 2026년 11월 24일부터 적용됩니다.</li>
+    <li>이 개인정보 처리방침은 2026년 11월 29일부터 적용됩니다.</li>
     <li>내용을 변경하는 경우 시행일 7일 전부터 서비스 내에 공지하며, 이용자의 권리에 중요한 변경이 있는 경우에는 30일 전부터 공지합니다.</li>
-    <li>이전 개인정보 처리방침: <a href="Runveal_Privacy_v1.0.html">버전 1.0 (2026년 11월 18일 ~ 2026년 11월 23일)</a></li>
+    <li>변경 내용 (버전 1.2): Android 앱의 앱 이용 통계 수집 시작, 수집 항목에 기능 이용 기록·러닝 요약 정보·위치 권한 허용 여부 추가</li>
+    <li>이전 개인정보 처리방침: <a href="Runveal_Privacy_v1.1.html">버전 1.1 (2026년 11월 24일 ~ 2026년 11월 28일)</a>, <a href="Runveal_Privacy_v1.0.html">버전 1.0 (2026년 11월 18일 ~ 2026년 11월 23일)</a></li>
   </ol>
 </main>
 <script>
