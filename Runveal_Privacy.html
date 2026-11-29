@@ -61,7 +61,7 @@ tr:last-child td{border-bottom:0}
     <div class="card"><b>회원가입</b><span>없어요. 로그인 없이 이용해요</span></div>
     <div class="card"><b>제3자 제공</b><span>하지 않아요</span></div>
     <div class="card wide accent"><b>위치 정보</b><span>기능에 필요한 위치만 서버에서 처리한 뒤 바로 폐기하고, 러닝 기록은 기기에만 저장해요</span></div>
-    <div class="card wide"><b>앱 이용 통계</b><span>서비스 개선을 위해 Google Analytics로 이름·연락처·위치 좌표 없이 앱 이용 통계(기능 이용 기록, 러닝 거리·시간 요약 등)를 수집해요. 광고에는 쓰지 않아요</span></div>
+    <div class="card wide"><b>앱 이용 통계</b><span>서비스 개선을 위해 Google Analytics로 이름·연락처·위치 좌표 없이 앱 이용 통계(기능 이용 기록, 러닝 거리·시간 요약 등)를 수집해요. 앱이 비정상 종료되면 원인 분석을 위해 오류 정보도 수집해요. 광고에는 쓰지 않아요</span></div>
     <div class="card wide"><b>문의</b><span><a href="mailto:runveal.team@gmail.com">runveal.team@gmail.com</a></span></div>
   </div>
 
@@ -88,7 +88,7 @@ tr:last-child td{border-bottom:0}
   <p>서비스는 회원가입이나 로그인 없이 이용할 수 있으며, 팀은 이름, 연락처, 계정 정보 등 이용자를 직접 알아볼 수 있는 정보를 수집하지 않습니다. 팀은 다음 목적을 위해서만 필요한 정보를 처리합니다.</p>
   <ol>
     <li>서비스 제공: 경로 추천, GPS 경로 보정, 현재 동네 확인, Health Connect 러닝 기록 불러오기</li>
-    <li>서비스 안정성 확보: 과도한 요청 방지</li>
+    <li>서비스 안정성 확보: 과도한 요청 방지, 앱 오류(비정상 종료) 원인 분석 및 수정</li>
     <li>문의 응대: 문의 확인 및 답변</li>
     <li>서비스 개선: 앱 이용 통계 분석 (기능별 이용률, 러닝 완주율, 코스 추천 성공률 등 파악)</li>
   </ol>
@@ -121,6 +121,12 @@ tr:last-child td{border-bottom:0}
           <td>앱 인스턴스 ID(앱 설치마다 무작위로 만들어지는 값), 기기 정보(기기 모델, OS 버전, 언어 설정), 앱 버전, 앱 최초 실행·접속 일시와 이용 시간, IP 주소로 추정한 대략적 지역(국가·도시), 기능 이용 기록(러닝 시작·완료, 코스 추천 요청과 추천 결과 수, 추천 코스로 러닝 시작, 코스 저장), 러닝 요약 정보(앱에서 측정한 러닝 1회의 거리, 시간, 새로 탐험한 거리), 위치 권한 허용·거부 여부<br><span class="note">위치 좌표와 러닝 경로는 포함하지 않으며, Health Connect에서 불러온 기록은 수집하지 않습니다.</span></td>
           <td>개인정보 보호법 제15조 제1항 제6호 (정당한 이익: 서비스 품질 개선)</td>
           <td>수집일로부터 2개월</td>
+        </tr>
+        <tr>
+          <td>앱 오류 분석</td>
+          <td>앱이 비정상 종료될 때의 오류 정보(발생 일시, 오류가 발생한 코드 위치), Crashlytics 설치 ID(앱 설치마다 무작위로 만들어지는 값), 기기 정보(기기 모델, OS 버전, 기기 방향, 남은 메모리·저장 공간, 탈옥·루팅 여부), 앱 버전<br><span class="note">위치 좌표, 러닝 기록, Health Connect 정보는 포함하지 않습니다.</span></td>
+          <td>개인정보 보호법 제15조 제1항 제6호 (정당한 이익: 서비스 안정성 확보)</td>
+          <td>수집일로부터 90일</td>
         </tr>
       </tbody>
     </table>
@@ -185,12 +191,12 @@ tr:last-child td{border-bottom:0}
       <thead><tr><th>수탁자</th><th>위탁 업무</th></tr></thead>
       <tbody>
         <tr><td>Microsoft Corporation (Microsoft Azure, Korea Central 리전, 서울)</td><td>서버 운영 및 위치 기반 기능 처리</td></tr>
-        <tr><td>Google LLC (Google Analytics for Firebase)</td><td>앱 이용 통계 수집 및 분석</td></tr>
+        <tr><td>Google LLC (Google Analytics for Firebase, Firebase Crashlytics)</td><td>앱 이용 통계 수집 및 분석, 앱 오류 정보 수집 및 분석</td></tr>
       </tbody>
     </table>
   </div>
   <p><b>개인정보의 국외 이전</b></p>
-  <p>팀은 앱 이용 통계 분석을 위해 다음과 같이 개인정보를 국외로 이전합니다. 위치 좌표, 러닝 경로, Health Connect에서 불러온 기록은 국외로 이전하지 않습니다.</p>
+  <p>팀은 앱 이용 통계 분석과 앱 오류 분석을 위해 다음과 같이 개인정보를 국외로 이전합니다. 위치 좌표, 러닝 경로, Health Connect에서 불러온 기록은 국외로 이전하지 않습니다.</p>
   <div class="table-wrap">
     <table>
       <thead><tr><th>구분</th><th>내용</th></tr></thead>
@@ -198,9 +204,9 @@ tr:last-child td{border-bottom:0}
         <tr><td>이전받는 자</td><td>Google LLC (개인정보 문의: <a href="https://support.google.com/policies/contact/general_privacy_form">Google 개인정보 문의 양식</a>)</td></tr>
         <tr><td>이전 국가</td><td>미국 등 Google의 데이터 센터가 있는 국가</td></tr>
         <tr><td>이전 시기와 방법</td><td>앱(Android, iOS)을 이용할 때 네트워크를 통해 수시로 전송</td></tr>
-        <tr><td>이전 항목</td><td>제2조의 앱 이용 통계 항목</td></tr>
-        <tr><td>이전 목적</td><td>앱 이용 통계 분석을 통한 서비스 개선</td></tr>
-        <tr><td>보유 기간</td><td>수집일로부터 2개월</td></tr>
+        <tr><td>이전 항목</td><td>제2조의 앱 이용 통계 항목과 앱 오류 분석 항목</td></tr>
+        <tr><td>이전 목적</td><td>앱 이용 통계 분석을 통한 서비스 개선, 앱 오류 원인 분석을 통한 서비스 안정성 확보</td></tr>
+        <tr><td>보유 기간</td><td>앱 이용 통계: 수집일로부터 2개월, 앱 오류 정보: 수집일로부터 90일</td></tr>
         <tr><td>거부 방법과 효과</td><td>제10조의 방법으로 수집을 중단할 수 있으며, 거부해도 서비스 이용에는 제한이 없습니다.</td></tr>
       </tbody>
     </table>
@@ -223,6 +229,7 @@ tr:last-child td{border-bottom:0}
   <ol>
     <li>팀은 앱에서 쿠키와 광고 식별자(IDFA, 광고 ID)를 사용하지 않으며, 맞춤형 광고를 하지 않습니다.</li>
     <li>앱(Android, iOS)은 서비스 개선을 위해 Google Analytics for Firebase로 제2조의 앱 이용 통계를 자동으로 수집합니다. 수집한 정보는 통계 분석에만 사용하며, 이용자 개인을 알아보는 데 사용하지 않습니다.</li>
+    <li>앱이 비정상 종료되면 Firebase Crashlytics로 제2조의 앱 오류 정보가 자동으로 수집되며, 오류 원인 분석과 수정에만 사용합니다.</li>
     <li>수집을 원하지 않는 이용자는 앱을 삭제하여 수집을 중단할 수 있으며, 이미 수집된 정보는 제2조의 보유 기간이 지나면 자동으로 삭제됩니다.</li>
   </ol>
 
@@ -247,7 +254,7 @@ tr:last-child td{border-bottom:0}
   <ol>
     <li>이 개인정보 처리방침은 2026년 11월 29일부터 적용됩니다.</li>
     <li>내용을 변경하는 경우 시행일 7일 전부터 서비스 내에 공지하며, 이용자의 권리에 중요한 변경이 있는 경우에는 30일 전부터 공지합니다.</li>
-    <li>변경 내용 (버전 1.2): Android 앱의 앱 이용 통계 수집 시작, 수집 항목에 기능 이용 기록·러닝 요약 정보·위치 권한 허용 여부 추가</li>
+    <li>변경 내용 (버전 1.2): Android 앱의 앱 이용 통계 수집 시작, 수집 항목에 기능 이용 기록·러닝 요약 정보·위치 권한 허용 여부 추가, 앱 오류 분석(Firebase Crashlytics) 추가</li>
     <li>이전 개인정보 처리방침: <a href="Runveal_Privacy_v1.1.html">버전 1.1 (2026년 11월 24일 ~ 2026년 11월 28일)</a>, <a href="Runveal_Privacy_v1.0.html">버전 1.0 (2026년 11월 18일 ~ 2026년 11월 23일)</a></li>
   </ol>
 </main>
